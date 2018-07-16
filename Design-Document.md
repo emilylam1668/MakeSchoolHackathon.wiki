@@ -1,11 +1,11 @@
 # Social Scanner
-[1-2 sentence description of the app]
+This app allows you to share all your social media handles through scanning one QR code.
 ​
 ## Audience
-[Who cares/uses it? why?]
+The intended audience mostly consists of teenagers who want to exchange social media profiles.
 ​
 ## Experience
-A user opens the app... [complete this thought]
+A user opens the app and is led to a screen to enter his/her social media handles and then clicks a button, resulting in a QR code being created, so the user can then choose to share his/her QR code with others.
 ​
 # Technical
 ## Models
