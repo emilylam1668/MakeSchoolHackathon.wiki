@@ -1,4 +1,4 @@
-# My App Name
+# Social Scanner
 [1-2 sentence description of the app]
 ​
 ## Audience
@@ -20,7 +20,7 @@ A user opens the app... [complete this thought]
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
 ​
-# Weekly Milestone
+# Week Milestone
 ## Tuesday/Wednesday - Usable Build
 [List of tasks needed to be complete before you can start user testing]
 - task 1
