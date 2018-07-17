@@ -12,32 +12,25 @@ A user opens the app and is led to a screen to enter his/her social media handle
 [What data are we dealing with? What classes will we create for that data?]
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
+We will need the logos of the social media companies. 
 ​
 ## Controllers
-[What controllers will we need? What will they do?]
+We will need table view controllers so that we can display the different apps the user can input their usernames into. 
 ​
 ## Other
-[Any other frameworks / things we will need? Helpers? Services?]
+Some sort of QR code API
 ​
 # Week Milestone
 ## Tuesday/Wednesday - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- task 1
-- task 2
-- task 3
-- [...]
+- Tableview completed
+- QR Code API inserted + working
 ​
 ## Thursday - Finish Features
 [List of tasks to complete the implementation of features]
-- task 1
-- task 2
-- task 3
-- [...]
+- Make our app look nicer (especially the tableview) 
 ​
 ## Friday - Polish
 [List of tasks needed to polish and ship to the app store]
-- task 1
-- task 2
-- task 3
-- [...]
+- Wrap everything up
+- TBD?
